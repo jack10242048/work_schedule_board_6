@@ -1,0 +1,43 @@
+<!DOCTYPE html> 
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Board</title>
+    <link rel="stylesheet" href="completed_events_style.css">
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.css" rel="stylesheet">
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js'></script>
+</head>
+<body>
+
+
+    <div class="main_container">
+        <div class="picture_area">
+
+
+
+            <p>已完成工作</p>
+
+            <div class="schedule_container">
+                <div class="schedule_item">
+                    <div class="schedule_item_startData"><label>開始日期</label></div>
+                    <div class="schedule_item_endData"><label>結束日期</label></div>
+                    <div class="schedule_item_event"><label>工作內容</label></div>
+                </div>
+            </div>
+        </div>
+
+        
+    </div> 
+
+    <div id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Calendar position -->
+    <div id="calendar"></div>
+
+    <script type="module" src="completed_events_script.js"></script>
+    
+</body>
+</html>
